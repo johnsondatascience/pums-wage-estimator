@@ -1,0 +1,30 @@
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.9
+requests>=2.31.0
+python-dotenv>=1.0.0
+urllib3>=2.0.0
+
+# Analysis dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+jupyter>=1.0.0
+scipy>=1.10.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+joblib>=1.3.0
+mapie>=0.8.0  # Conformal prediction for valid confidence intervals
+
+# Web Application (Dash - legacy)
+dash>=2.14.0
+dash-bootstrap-components>=1.5.0
+
+# Web Application (FastAPI)
+fastapi>=0.100.0
+uvicorn>=0.23.0
+
+# Web Application (Streamlit - primary)
+streamlit>=1.29.0
+plotly>=5.18.0

@@ -1,0 +1,24 @@
+[theme]
+# Primary accent color for interactive elements
+primaryColor = "#636EFA"
+
+# Background color for the main content area
+backgroundColor = "#FFFFFF"
+
+# Background color for sidebar and most interactive widgets
+secondaryBackgroundColor = "#F0F2F6"
+
+# Color used for almost all text
+textColor = "#262730"
+
+# Font family for all text in the app
+font = "sans serif"
+
+[server]
+# Run on localhost by default for security
+address = "127.0.0.1"
+port = 8501
+
+[browser]
+# Don't automatically gather usage stats
+gatherUsageStats = false
